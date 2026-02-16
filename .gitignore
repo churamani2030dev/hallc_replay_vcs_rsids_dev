@@ -29,3 +29,8 @@ hcana
 
 .vscode/cache/
 cache.BAD_*/
+
+# editor swap/backup
+*.swp
+*.bak
+*~
