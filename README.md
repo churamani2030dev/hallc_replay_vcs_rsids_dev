@@ -1,0 +1,3 @@
+-VCS and R-SIDIS can be run from this replay 
+-For the R-SIDIS we need to link ./make_cache_link.csh <run Number>
+-Missing Mass Squared now matched with data
