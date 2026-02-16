@@ -14,7 +14,7 @@ if ( $# < 3 ) then
 endif
 
 set run=$1
-set ev="50000"
+set ev="400000"
 set proc=$2
 set target=$3
 set dir=`pwd`
